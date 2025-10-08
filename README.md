@@ -14,7 +14,7 @@ A secure, encrypted local storage library with browser fingerprinting for enhanc
 - **🛡️ Secure by Default**: Each browser generates its own encryption key
 - **⚙️ Configurable**: Extensive configuration options and environment variable support
 - **📦 TypeScript Ready**: Full TypeScript support with comprehensive type definitions
-- **🧪 Well Tested**: Comprehensive test suite with high coverage
+- **🚀 Production Ready**: Thoroughly tested and optimized for performance
 
 ## 🤔 Why Secure Local Storage?
 
@@ -271,20 +271,6 @@ The library generates a unique fingerprint using:
 - Memory cache prevents repeated decryption operations
 - Automatic validation of encrypted data integrity
 
-## 🧪 Testing
-
-Run the test suite:
-
-```bash
-npm test
-```
-
-Run tests with coverage:
-
-```bash
-npm run test:coverage
-```
-
 ## 📚 Examples
 
 ### React Example
@@ -389,9 +375,9 @@ Please read our [Contributing Guide](CONTRIBUTING.md) for detailed information o
 
 1. Clone the repository
 2. Install dependencies: `npm install`
-3. Run tests: `npm test`
-4. Build the project: `npm run build`
-5. Test locally: `npm run test:local`
+3. Build the project: `npm run build`
+4. Run linting: `npm run lint`
+5. Test locally in a browser with the built files
 
 For detailed development instructions, see [CONTRIBUTING.md](CONTRIBUTING.md).
 

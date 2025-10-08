@@ -62,9 +62,6 @@ npm run lint
 
 # Build the project
 npm run build
-
-# Run tests
-npm test
 ```
 
 ### 3. Development Scripts
@@ -74,9 +71,6 @@ npm test
 | `npm run build` | Build the production bundle |
 | `npm run build:watch` | Build in watch mode for development |
 | `npm run dev` | Start development mode with watch |
-| `npm test` | Run the test suite |
-| `npm run test:watch` | Run tests in watch mode |
-| `npm run test:coverage` | Run tests with coverage report |
 | `npm run lint` | Check code style with ESLint |
 | `npm run lint:fix` | Fix linting issues automatically |
 | `npm run typecheck` | Check TypeScript types |
