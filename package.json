@@ -1,8 +1,11 @@
 {
-  "name": "secure-local-storage",
-  "version": "1.0.0",
+  "name": "@jahidulsaeid/secure-local-storage",
+  "version": "1.0.1",
   "description": "A secure, encrypted local storage library with browser fingerprinting for enhanced security",
   "main": "dist/index.js",
+  "publishConfig": {
+    "access": "public"
+  },
   "module": "dist/index.esm.js",
   "types": "dist/index.d.ts",
   "files": [
@@ -22,7 +25,7 @@
     "lint": "eslint src --ext .ts,.tsx",
     "lint:fix": "eslint src --ext .ts,.tsx --fix",
     "typecheck": "tsc --noEmit",
-    "prepublishOnly": "npm run build && npm run test && npm run lint",
+    "prepublishOnly": "npm run build && npm run lint",
     "preversion": "npm run test && npm run lint",
     "version": "npm run build && git add -A dist",
     "postversion": "git push && git push --tags",

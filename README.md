@@ -1,6 +1,6 @@
 # 🔒 Secure Local Storage
 
-[![npm](https://img.shields.io/npm/v/secure-local-storage.svg)](https://www.npmjs.com/package/secure-local-storage) [![downloads](https://img.shields.io/npm/dm/secure-local-storage.svg)](http://npm-stat.com/charts.html?package=secure-local-storage) [![TypeScript](https://img.shields.io/badge/TypeScript-Ready-blue.svg)](https://www.typescriptlang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![npm](https://img.shields.io/npm/v/@jahidulsaeid/secure-local-storage.svg)](https://www.npmjs.com/package/@jahidulsaeid/secure-local-storage) [![downloads](https://img.shields.io/npm/dm/@jahidulsaeid/secure-local-storage.svg)](http://npm-stat.com/charts.html?package=@jahidulsaeid/secure-local-storage) [![TypeScript](https://img.shields.io/badge/TypeScript-Ready-blue.svg)](https://www.typescriptlang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A secure, encrypted local storage library with browser fingerprinting for enhanced security. This library provides a drop-in replacement for localStorage with automatic encryption, type preservation, and browser-specific security keys.
 
@@ -38,13 +38,13 @@ This ensures that data encrypted in one browser cannot be decrypted in another, 
 ## 📦 Installation
 
 ```bash
-npm install secure-local-storage
+npm install @jahidulsaeid/secure-local-storage
 ```
 
 or
 
 ```bash
-yarn add secure-local-storage
+yarn add @jahidulsaeid/secure-local-storage
 ```
 
 ## 🏃‍♂️ Quick Start
@@ -52,7 +52,7 @@ yarn add secure-local-storage
 ### Basic Usage
 
 ```typescript
-import secureLocalStorage from 'secure-local-storage';
+import secureLocalStorage from '@jahidulsaeid/secure-local-storage';
 
 // Store different data types
 secureLocalStorage.setItem('user', {
@@ -87,7 +87,7 @@ const length = secureLocalStorage.length(); // Returns number
 ### Advanced Usage
 
 ```typescript
-import { SecureLocalStorage } from 'secure-local-storage';
+import { SecureLocalStorage } from '@jahidulsaeid/secure-local-storage';
 
 // Create a custom instance with configuration
 const customStorage = SecureLocalStorage.getInstance({
@@ -291,7 +291,7 @@ npm run test:coverage
 
 ```tsx
 import React, { useState, useEffect } from 'react';
-import secureLocalStorage from 'secure-local-storage';
+import secureLocalStorage from '@jahidulsaeid/secure-local-storage';
 
 const UserProfile: React.FC = () => {
   const [user, setUser] = useState(null);
@@ -344,7 +344,7 @@ const UserProfile: React.FC = () => {
 </template>
 
 <script>
-import secureLocalStorage from 'secure-local-storage';
+import secureLocalStorage from '@jahidulsaeid/secure-local-storage';
 
 export default {
   data() {
